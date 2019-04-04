@@ -5,7 +5,7 @@ We strongly recommend reading [the Stanford University CS231n Course](http://cs2
 Knowing how to use [python/numpy](http://cs231n.github.io/python-numpy-tutorial/) properly is a must!
 
 #### Pytorch
-We all use [Pytorch](https://pytorch.org/) as it is the most flexible and intuitive deep learning framework. This power is mostly enabled by its capacity to build its compute graph [on-the-fly](https://medium.com/intuitionmachine/pytorch-dynamic-computational-graphs-and-modular-deep-learning-7e7f89f18d1). We **strongly** recommend you to learn this framework!
+We all use [Pytorch](https://pytorch.org/) as it is the most flexible and intuitive deep learning framework. This power is mostly enabled by its capacity to build its compute graph [on-the-fly](https://medium.com/intuitionmachine/pytorch-dynamic-computational-graphs-and-modular-deep-learning-7e7f89f18d1). We **strongly** recommend you to learn about this framework!
 
 ##### Installing
 Installing pytorch is easy, all you need is to follow this [link](https://pytorch.org/).

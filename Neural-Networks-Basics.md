@@ -1,5 +1,5 @@
 ### Before you start to write code
-We strongly recommend reading [the Stanford University CS231n Course](http://cs231n.github.io/).
+We recommend reading [the Stanford University CS231n Course](http://cs231n.github.io/) which is a good source of knowledge on neural networks. We could select a sub-list of important courses but they are actually all useful.
 
 ### Code
 Knowing how to use [python/numpy](http://cs231n.github.io/python-numpy-tutorial/) properly is a must!

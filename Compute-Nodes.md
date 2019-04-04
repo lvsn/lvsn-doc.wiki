@@ -15,7 +15,7 @@ Currently, synchronising the processes between the students is simply done by co
 | tchaikovsky   | 24            | 128G   | Titan V : 12G <br> Titan V : 12G |
 
 ### Data
-Also there is no way to manage memory usage on the remote machines, so please be considerate of the space you are using as other might need the space for their experimentations. We recommend to use SSD memory only on a short period of time to accelerate your experiments, do not keep data in there, the *data paths* are there for this reason.
+Also there is no way to manage memory usage on the remote machines, so please be considerate of the space you are using as other might need the space for their experimentations. We recommend to use SSD memory only on a short period of time to accelerate your experiments, do not keep data in there, the *data paths* are there for this reason. Note that if space is needed, ask on Slack (e.g. #jfgroup).
 
 | Name          | SSD path : Total space  | Data paths : Total space |
 | :------------ |:------------------------|:-------------------------|

@@ -4,17 +4,25 @@ Training neural networks requires a huge amount of resources (GPU, CPU, RAM, etc
 ## Jean-François's Machines
 Here is a list of the servers owned by Jean-François Lalonde at LVSN. Note that to have access you need to contact the IT service (aide-vision@gel.ulaval.ca) with JF in cc. 
 
+### Hardware
 Currently, synchronising the processes between the students is simply done by communicating *directly*. If you need a resource (e.g. GPU), do not hesitate to ask on Slack (e.g. #jfgroup channel).
 
+| Name          | CPU Core | RAM   | GPUs : RAM  | 
+| :------------ |:--------:|:-----:|:------------|
+| rachmaninoff  | 12            | 64G   | GeForce GTX TITAN X : 12 G |
+| mendelssohn   | 20            | 128G   | Tesla K40c : 12 G <br> Titan X (Pascal) : 12G |
+| schubert      | 12            | 128G   | Titan X (Pascal) : 12 G <br> Titan X (Pascal) : 12 G <br> Titan Xp : 12 Gb | 
+| tchaikovsky   | 24            | 128G   | Titan V : 12G <br> Titan V : 12G |
+
+### Data
 Also there is no way to manage memory usage on the remote machines, so please be considerate of the space you are using as other might need the space for their experimentations. We recommend to use SSD memory only on a short period of time to accelerate your experiments, do not keep data in there, the *data paths* are there for this reason.
 
-| Name          | CPU      | RAM   | GPUs : RAM  | SSD path : Total space  | Data paths : Total space |
-| :------------ |:--------:|:-----:|:------------|:------------------------|:-------------------------|
-| rachmaninoff  | 12            | 64G   | GeForce GTX TITAN X : 12 G | /home/local : 239 G | /gel/rachmaninoff/data : 11T <br> /home/debussy/sibelius : 5.8T <br> /home/debussy/ravel : 16T|
-| mendelssohn   | 20            | 128G   | Tesla K40c : 12 G <br> Titan X (Pascal) : 12G | /home-local : 235 G | /home-local2 : 1.8T |
-| schubert      | 12            | 128G   | Titan X (Pascal) : 12 G <br> Titan X (Pascal) : 12 G <br> Titan Xp : 12 Gb | /home : 440 G | /home-local : 1T <br> /home-local2 : 4.5T |
-| tchaikovsky   | 24            | 128G   | Titan V : 12G <br> Titan V : 12G | /home-local : 325 G | /home-local2 : 3.7T |
-
+| Name          | SSD path : Total space  | Data paths : Total space |
+| :------------ |:------------------------|:-------------------------|
+| rachmaninoff  | /home/local : 239 G | /gel/rachmaninoff/data : 11T <br> /home/debussy/sibelius : 5.8T <br> /home/debussy/ravel : 16T|
+| mendelssohn   | /home-local : 235 G | /home-local2 : 1.8T |
+| schubert      | /home : 440 G | /home-local : 1T <br> /home-local2 : 4.5T |
+| tchaikovsky   | /home-local : 325 G | /home-local2 : 3.7T |
 # Tools
 The following sections is a list of tools useful when working on remote machines. Note that this guide is just to make you *aware* of these tools, read their documentation for more information.
 

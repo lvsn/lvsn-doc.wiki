@@ -56,7 +56,7 @@ rsync -avzh /your/local/folder <idul>@<servername>.gel.ulaval.ca:/path/to/folder
 ```
 
 ## Docker
-Docker is probably the most important software to know, so we dedicated its own [page](https://github.com/lvsn/lvsn-doc/wiki/Docker). Docker can be seen as fast and efficient way of deploying virtual machines. Docker is fast because it does not virtualize the hardware but only the OS ([info](https://www.docker.com/resources/what-container)). Here we use it mainly to isolate our project dependencies, it gives great freedom over what library you can install and makes your experiment easier to setup and use in the future.
+Docker is probably the most important software to know in this document, so we dedicated its own [page](https://github.com/lvsn/lvsn-doc/wiki/Docker). Docker can be seen as a fast and efficient way of deploying virtual machines. Docker is fast because it does not virtualize the hardware but only the OS ([info](https://www.docker.com/resources/what-container)). Here we use it mainly to isolate our project dependencies, it gives great freedom over what library you can install and makes your experiment easier to setup and use in the future.
 
 ## Terminal multiplexing
 If you ssh in a remote machine, you might need multiple terminals, or want to keep the terminal alive even if you lose your connection. You can use tmux:

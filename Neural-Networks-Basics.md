@@ -13,7 +13,7 @@ Installing pytorch is easy, all you need is to follow this [link](https://pytorc
 ##### Tutorials
 Some useful resources on how to use the framework:
 - Official Pytorch [Tutorials](https://pytorch.org/tutorials/);
-- Code [examples](https://github.com/yunjey/pytorch-tutorial);
+- Code [examples](https://github.com/soravux/pytorch_tutorial) by Yannick Hold-Geoffroy;
 - Train on MNIST [step-by-step](https://nextjournal.com/gkoehler/pytorch-mnist).
 
 ##### Useful Tools

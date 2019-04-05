@@ -32,7 +32,10 @@ To log on a machine you may use ssh (change <idul> for yours, and <servername> f
 ssh <idul>@<servername>.gel.ulaval.ca
 ```
 If you are outside of ulaval's network you can use the university's [vpn](https://www.dti.ulaval.ca/connexion-au-reseau-de-lul/reseau-distance) or tunnel through pika.gel.ulaval.ca.
-
+```
+ssh -t <idul>@pika.gel.ulaval.ca ssh <idul>@<servername>.gel.ulaval.ca
+```
+Note that you may have to setup an ssh key.
 
 
 ## Download/Upload files

@@ -50,9 +50,7 @@ docker load -i /path/to/file.tar
 ```
 
 ## Run your container
-```
-nvidia-docker run -it --rm -v /path/to/local/folder:/path/to/mount/point/ docker-image-name /bin/bash
-```
+`nvidia-docker run -it --rm -v /path/to/local/folder:/path/to/mount/point/ docker-image-name /bin/bash`
 
 `nvidia-docker run` will run a container and load the nvidia driver in the container. You can also try `docker run --runtime=nvidia`.
 

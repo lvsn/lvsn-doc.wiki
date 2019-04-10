@@ -50,7 +50,13 @@ docker load -i /path/to/file.tar
 ```
 
 ## Run your container
-todo...
+```
+nvidia-docker run -it --rm -v /path/to/local/folder:/path/to/mount/point/ docker-image-name /bin/bash
+```
+
+`nvidia-docker run` will run a container and load the nvidia driver in the container. You can also try `docker run --runtime=nvidia`.
+
+`-it` flag enables interactive container, `/bin/bash` in the end tells the command to execute after launching the container. `--rm` will remove the container after exit it, if you want to keep your container after exit, do not use this flag. `-v` flag will mount your local folder to the container. More flags can be found in the official [docs](https://docs.docker.com/engine/reference/run/), but most commonly used commands and flags are in the following cheat sheet.
 
 ## Cheat Sheet
 Cheat sheet made by Marc-André Gardner:

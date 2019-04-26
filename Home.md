@@ -2,6 +2,6 @@ This is the lvsn wiki. You can find general information on how to train neural n
 
 If you are new, I recommand you to read the wiki in the following order:
 - [Neural Network Basics](https://github.com/lvsn/lvsn-doc/wiki/Neural-Networks-Basics)
-- [Research Tips](https://github.com/lvsn/lvsn-doc/wiki/Research-Tips)
 - [Compute Nodes](https://github.com/lvsn/lvsn-doc/wiki/Compute-Nodes)
 - [Docker](https://github.com/lvsn/lvsn-doc/wiki/Docker)
+- [Research Tips](https://github.com/lvsn/lvsn-doc/wiki/Research-Tips)

@@ -50,11 +50,37 @@ docker load -i /path/to/file.tar
 ```
 
 ## Run your container
-`nvidia-docker run -it --rm -v /path/to/local/folder:/path/to/mount/point/ docker-image-name /bin/bash`
+Now you have an image and you want to execute it in a container, said differently, you want to start executing process in the system described by the image. You can run a terminal with:
+```
+nvidia-docker run -it --rm image-name /bin/bash
+```
+the it option will allocate a tty for the container (so you can use the terminal without returning) and rm will clean the container after you exit. You can use `docker ps -a` to check for stopped container. Please delete them if you don't use them anymore as they take up memory on the system.
 
-`nvidia-docker run` will run a container and load the nvidia driver in the container. You can also try `docker run --runtime=nvidia`.
+Once you are in the container you have root access in anything within it! You can install packages etc. Note that any change done to the container won't affect the *image*. If you want to update the image you need to commit it:
+```
+docker commit container-id image-name:tag
+```
+## Accessing data
+Now you can start a terminal in a system based on your own image, but how do you access your 5To dataset from within the container? You could copy them to your container, but this is not practical. The best option is to *mount* a path from the host machine into your docker. For this you need the -v option with the run command:
+```
+nvidia-docker run -it --rm -v $HOME/mycode:/mnt/code image-name /bin/bash
+```
+The -v command will mount the first path in the host file system and mount it as the second path. Note that you can use multiple -v. You can specify read/write permission (e.g. :ro at the end for reading only). Example where your dataset is read only:
+```
+nvidia-docker run -it --rm -v $HOME/mycode:/mnt/code \
+                           -v $HOME/mydataset:/mnt/dataset:ro \
+                           -v $HOME/myresults:/mnt/results \
+                           image-name /bin/bash
+```
+Note that if you create files in your mount points, it will create them as owned by root and may not be able to access them on your host machine (if you don't have root access). You can pass your user id to the container to avoid this problem:
+```
+nvidia-docker run -u "id -u $USER" -it --rm image-name /bin/bash
+```
 
-`-it` flag enables interactive container, `/bin/bash` in the end tells the command to execute after launching the container. `--rm` will remove the container after exit it, if you want to keep your container after exit, do not use this flag. `-v` flag will mount your local folder to the container. More flags can be found in the official [docs](https://docs.docker.com/engine/reference/run/), but most commonly used commands and flags are in the following cheat sheet.
+## Attach/Detach from container
+What if you are running a long process and need to get out of your terminal without stopping your process? <br>
+You can *detach* from your terminal with :`Ctrl-p` + `Ctrl-q`. <br>
+You can *attach* to it with : `docker attach container-id`. <br>
 
 ## Cheat Sheet
 Cheat sheet made by Marc-André Gardner:

@@ -79,8 +79,8 @@ You can list active session with
 tmux ls
 ```
 ### Install packages
-Most of the cases, we don't have `root` access to these computers. If you want to install libraries, forget `apt-get`, you will need to compile them locally.
-In the repo, we provide some scripts to install [python](https://github.com/lvsn/lvsn-doc/blob/master/install_python3.py), [tmux](https://github.com/lvsn/lvsn-doc/blob/master/install_tmux.py), etc.
+Most of the cases, we don't have `root` access to these computers. If you want to install libraries under your folder, forget `apt-get`, you will need to compile them **locally**.
+In the repo, we provide some scripts to install [python](https://github.com/lvsn/lvsn-doc/blob/master/install_python3.sh), [tmux](https://github.com/lvsn/lvsn-doc/blob/master/install_tmux.sh), etc.
 
 ### credit
 - Inspired by Gabriel Leclerc's [documentation](https://github.com/PandaGab/christian-server-setup).

@@ -9,7 +9,7 @@ Currently, synchronising the processes between the students is simply done by co
 
 | Name          | CPU Core | RAM   | GPUs : RAM  | 
 | :------------ |:--------:|:-----:|:------------|
-| rachmaninoff  | 12            | 64G   | Tesla K40c : 12 G  |
+| rachmaninoff  | 12            | 64G   | Tesla K40c : 12 G <br> Tesla K40c : 12 G |
 | mendelssohn   | 20            | 128G   | GeForce GTX TITAN X : 12 G <br> Titan X (Pascal) : 12G |
 | schubert      | 12            | 128G   | Titan X (Pascal) : 12 G <br> Titan X (Pascal) : 12 G <br> Titan Xp : 12 Gb | 
 | tchaikovsky   | 24            | 128G   | Titan V : 12G <br> Titan V : 12G |

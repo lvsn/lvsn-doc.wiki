@@ -82,6 +82,9 @@ What if you are running a long process and need to get out of your terminal with
 You can *detach* from your terminal with :`Ctrl-p` + `Ctrl-q`. <br>
 You can *attach* to it with : `docker attach container-id`. <br>
 
+## Running GUI application inside docker?
+You can modify and run [this script](https://github.com/lvsn/lvsn-doc/blob/master/scripts/docker_display_gui.sh) to enable display forward from docker to its host.
+
 ## Cheat Sheet
 Cheat sheet made by Marc-André Gardner:
 

@@ -16,6 +16,7 @@ Currently, synchronising the processes between the students is simply done by co
 
 ### Data
 Also there is no way to manage memory usage on the remote machines, so please be considerate of the space you are using as other might need the space for their experimentations. We recommend to use SSD memory only on a short period of time to accelerate your experiments, do not keep data in there, the *data paths* are there for this reason. Note that if space is needed, ask on Slack (e.g. #jfgroup).
+Note: the data on these machines are *NOT BACKED UP*.
 
 | Name          | SSD path : Total space  | Data paths : Total space |
 | :------------ |:------------------------|:-------------------------|

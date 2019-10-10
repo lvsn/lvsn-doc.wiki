@@ -80,7 +80,7 @@ tmux ls
 ```
 ### Install packages
 Most of the cases, we don't have `root` access to these computers. If you want to install libraries under your folder, forget `apt-get`, you will need to compile them **locally**.
-In the repo, we provide some scripts to install [python](https://github.com/lvsn/lvsn-doc/blob/master/install_python3.sh), [tmux](https://github.com/lvsn/lvsn-doc/blob/master/install_tmux.sh), etc.
+In the repo, we provide some scripts to install [python](https://github.com/lvsn/lvsn-doc/blob/master/scripts/install_python3.sh), [tmux](https://github.com/lvsn/lvsn-doc/blob/master/scripts/install_tmux.sh), [openexr](https://github.com/lvsn/lvsn-doc/blob/master/scripts/install_openexr.sh), etc.
 
 ### credit
 - Inspired by Gabriel Leclerc's [documentation](https://github.com/PandaGab/christian-server-setup).

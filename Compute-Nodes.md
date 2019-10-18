@@ -2,7 +2,7 @@
 Training neural networks requires a huge amount of resources (GPU, CPU, RAM, etc.) and your local computer might not be enough for your heavy tasks. We have several machines that you can access with high quality hardware for your experimentations. This section will provide information on the machine we own, and how to work with them.
 
 ## Jean-François's Machines
-Here is a list of the servers owned by Jean-François Lalonde at LVSN. Note that to have access you need to contact the IT service (aide-vision@gel.ulaval.ca) with JF in cc. 
+Here is a list of the servers owned by Jean-François Lalonde at LVSN. Note that to have access you need to contact the IT service (aide-vision@gel.ulaval.ca) with JF in cc.
 
 ### Hardware
 Currently, synchronising the processes between the students is simply done by communicating *directly*. If you need a resource (e.g. GPU), do not hesitate to ask on Slack (e.g. #jfgroup channel).
@@ -24,6 +24,10 @@ Note: the data on these machines are *NOT BACKED UP*.
 | mendelssohn   | /home-local : 235 G | /home-local2 : 1.8T |
 | schubert      | /home : 440 G | /home-local : 1T <br> /home-local2 : 4.5T |
 | tchaikovsky   | /home-local : 325 G | /home-local2 : 3.7T |
+
+### Webserver
+Rachmaninoff is used as a webserver. If you want to expose files to the world, you can create a soft link of your files to the path ```/home/local/server_public/skymangler/imgstorage``` and then access it with a link such as ```http://rachmaninoff.gel.ulaval.ca/static/your_file_name```
+
 # Tools
 The following sections is a list of tools useful when working on remote machines. Note that this guide is just to make you *aware* of these tools, read their documentation for more information.
 

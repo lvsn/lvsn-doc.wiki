@@ -10,10 +10,10 @@ Currently, synchronising the processes between the students is simply done by co
 | Name          | CPU Core | RAM   | GPUs : RAM  | CUDA |
 | :------------ |:--------:|:-----:|:------------|:-----:|
 | rachmaninoff  | 12            | 64G   | Tesla K40c : 12 G <br> Tesla K40c : 12 G | 7.5 |
-| mendelssohn   | 20            | 128G   | GeForce GTX TITAN X : 12 G <br> Titan X (Pascal) : 12G | 10.0 |
-| schubert      | 12            | 128G   | Titan X (Pascal) : 12 G <br> Titan X (Pascal) : 12 G <br> Titan Xp : 12 Gb | 10.0 | 
-| tchaikovsky   | 24            | 128G   | Titan V : 12G <br> Titan RTX : 24G | 10.0 |
-
+| mendelssohn   | 20            | 126G   | GeForce GTX TITAN X : 12 G <br> Titan X (Pascal) : 12G | 10.0 |
+| schubert      | 12            | 126G   | Titan X (Pascal) : 12 G <br> Titan X (Pascal) : 12 G <br> Titan Xp : 12 Gb | 10.0 | 
+| tchaikovsky   | 24            | 126G   | Titan V : 12G <br> Titan RTX : 24G | 10.0 |
+| liszt   | 24            | 126G   | Titan V : 12G <br> Titan RTX : 24G | 10.1 |
 ### Data
 Also there is no way to manage memory usage on the remote machines, so please be considerate of the space you are using as other might need the space for their experimentations. We recommend to use SSD memory only on a short period of time to accelerate your experiments, do not keep data in there, the *data paths* are there for this reason. Note that if space is needed, ask on Slack (e.g. #jfgroup).
 Note: the data on these machines are *NOT BACKED UP*.
@@ -24,6 +24,7 @@ Note: the data on these machines are *NOT BACKED UP*.
 | mendelssohn   | /home-local : 235 G | /home-local2 : 1.8T |
 | schubert      | /home : 440 G | /home-local : 1T <br> /home-local2 : 4.5T |
 | tchaikovsky   | /home-local : 325 G | /home-local2 : 3.7T |
+| liszt   | /home-local : 325 G | /home-local2 : 3.7T |
 
 ### Webserver
 Rachmaninoff is used as a webserver. If you want to expose files to the world, you can create a soft link of your files to the path ```/home/local/server_public/skymangler/imgstorage``` and then access it with a link such as ```http://rachmaninoff.gel.ulaval.ca/static/your_file_name```

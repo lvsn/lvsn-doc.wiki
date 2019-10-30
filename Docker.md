@@ -54,12 +54,16 @@ Now you have an image and you want to execute it in a container, said differentl
 ```
 nvidia-docker run -it --rm image-name /bin/bash
 ```
-the it option will allocate a tty for the container (so you can use the terminal without returning) and rm will clean the container after you exit. You can use `docker ps -a` to check for stopped container. Please delete them if you don't use them anymore as they take up memory on the system.
+the `it` option will allocate a `tty` for the container (so you can use the terminal without returning) and rm will clean the container after you exit. You can use `docker ps -a` to check for the stopped container. Please delete them if you don't use them anymore as they take up memory on the system.
 
 Once you are in the container you have root access in anything within it! You can install packages etc. Note that any change done to the container won't affect the *image*. If you want to update the image you need to commit it:
 ```
 docker commit container-id image-name:tag
 ```
+### Troubleshooting
+First, check your docker version: `docker --version`.
+- `nvidia-docker: command not found`: the `nvidia-docker` is [deprecated](https://github.com/NVIDIA/nvidia-docker#upgrading-with-nvidia-docker2-deprecated) after `Docker version 19.03`. If the docker version is higher than `19.03`, you can start the container with `docker run -it --rm --gpus all image-name /bin/bash` or `docker run -it --rm --gpus --gpus '"device=1,2"' image-name /bin/bash`.
+
 ## Accessing data
 Now you can start a terminal in a system based on your own image, but how do you access your 5To dataset from within the container? You could copy them to your container, but this is not practical. The best option is to *mount* a path from the host machine into your docker. For this you need the -v option with the run command:
 ```

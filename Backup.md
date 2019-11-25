@@ -1,5 +1,3 @@
-# Backup
-
 The data on the [compute servers](https://github.com/lvsn/lvsn-doc/wiki/Compute-Nodes) **IS NOT BACKED UP**. To solve this, we have 2 solutions: 
 
 1) We have a RAID on Debussy (NAS on rachmaninoff). This should be used to backup large datasets and docker images. 

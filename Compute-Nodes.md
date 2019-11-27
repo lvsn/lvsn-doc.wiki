@@ -14,6 +14,7 @@ Currently, synchronising the processes between the students is simply done by co
 | schubert      | 12            | 126G   | Titan X (Pascal) : 12 G <br> Titan X (Pascal) : 12 G <br> Titan Xp : 12 Gb | 10.0 | 
 | tchaikovsky   | 24            | 126G   | Titan V : 12G <br> Titan RTX : 24G | 10.0 |
 | liszt   | 24            | 126G   | Titan V : 12G <br> Titan RTX : 24G | 10.1 |
+
 ### Data
 Also there is no way to manage memory usage on the remote machines, so please be considerate of the space you are using as other might need the space for their experimentations. We recommend to use SSD memory only on a short period of time to accelerate your experiments, do not keep data in there, the *data paths* are there for this reason. Note that if space is needed, ask on Slack (e.g. #jfgroup).
 Note: the data on these machines are *NOT BACKED UP*.
@@ -25,6 +26,15 @@ Note: the data on these machines are *NOT BACKED UP*.
 | schubert      | /home : 440 G | /home-local : 1T <br> /home-local2 : 4.5T |
 | tchaikovsky   | /home-local : 325 G | /home-local2 : 3.7T |
 | liszt   | /home-local : 325 G | /home-local2 : 3.7T |
+
+### Organizing your data on the compute servers
+
+This is Marc-Andre's strategy to avoid blowing things up:
+- My code is on the SSD (a few MB)
+- The main dataset is on the SSD (about 10 GB). I only read it, so I cannot possibly fill the SSD up by accident. On the other hand, it is indeed faster when I train.
+- Whatever I write (logs, checkpoints, intermediate results, etc.) goes on the HDD, the rationale being that here I can mess up something and just write hundreds of GBs of data by accident. If this is the case, I would rather have it done on the HDD, because 1) it takes much longer to fill so I have higher chances to uncover the problem before and 2) it should not prevent others to run or synchronize their code.
+
+_TL;DR_: whatever I *read*, I put it on the SSD (unless unreasonably large). Whatever I *write*, I put it on the HDD. I call it minimizing the surprise.
 
 ### Webserver
 Rachmaninoff is used as a webserver. If you want to expose files to the world, you can create a soft link of your files to the path ```/home/local/server_public/skymangler/imgstorage``` and then access it with a link such as ```http://rachmaninoff.gel.ulaval.ca/static/your_file_name```

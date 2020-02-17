@@ -149,3 +149,12 @@ printf $BATCHSIZE | parallel -j8 'CUDA_VISIBLE_DEVICES=$(({%} - 1)) \
 ```
 
 For more complex cases, [SLURM Managed Cluster](https://williamfalcon.github.io/pytorch-lightning/Trainer/SLURM%20Managed%20Cluster/) could be used. It's a Python library made to parallelize your code on a slurm cluster.
+
+## Using Comet-ML
+Since an internet connection is required to use the model.ml experiment python module, it is necessary to verify if it is available on the cluster.
+
+| Cluster | Availability | Note |
+| ---- |:--------:| :----:|
+| Béluga | Yes | Comet can be used after loading the httpproxy module: module load httpproxy |
+| Cedar | Yes | Internet access available |
+| Graham | No | Internet access disable |

@@ -17,7 +17,7 @@ To login to the different resources use ssh with your Compute Canada username an
 ## Environment Setup
 ### System Package
 
-Most softwares needed are already available as module. By default, they are not loaded. You can use the command `module load <package name>` to load a module and `module ls` to list the current module loaded. A list of all available module is available [here](https://docs.computecanada.ca/wiki/Available_software)
+Most softwares needed are already available as module. By default, they are not loaded. You can use the command `module load <package name>` to load a module and `module list` to list the current module loaded. A list of all available module is available [here](https://docs.computecanada.ca/wiki/Available_software)
 
 If you need a software that is not available as module, you have multiple options:
 1. You could build it yourself. In this case, do not use the resources (CPUs, memory) of the login node but submit a job with the adequate resources.
@@ -69,7 +69,7 @@ Also, every node has is own local storage which is more suitable for dataset wit
 ## Useful Command
 - `diskusage_report` : show available space and number of files
 - `module load` or `ml load`: load a module
-- `ml` or `module ls`: show loaded modules
+- `ml` or `module list`: show loaded modules
 - `ml spider` or `module spider`: find detailed information about a particular package
 - `sbatch`: start a job
 - `sq`: list jobs status

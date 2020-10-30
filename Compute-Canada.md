@@ -29,6 +29,8 @@ If you are using python, you can install packages in virtual environments with p
 
 Use `virtualenv --no-download /path/to/env` to create a virtual environment, `source /path/to/env` to activate the environment and `pip install <package name>` to install a package. If you want to use PyTorch, run `pip install torch torchvision` once your virtual environment is activated.
 
+There is exhaustive information about environment creation and python version installation at the follow link:[Compute Canada Python](https://docs.computecanada.ca/wiki/Python) 
+
 ## Job Submission
 Task are run with a scheduler so you need to ask for your resources and wait for them to be available. In practice this mean that you run a bash script with [Slurm](https://en.wikipedia.org/wiki/Slurm_Workload_Manager). In this script, you specify the **resources needed**, the expected **running time** and the **command** to run your task. If your time is exceeded, your job will be killed. Once your script is executed, it will be added to a waiting list and only when the resources are available your job will start.
 

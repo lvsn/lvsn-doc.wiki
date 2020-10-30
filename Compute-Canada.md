@@ -38,7 +38,8 @@ For example: `module load python/3.8`
 Then, use `virtualenv --no-download /path/to/env` to create a virtual environment
 
 You can activate the environment using:
-`source /path/to/env`
+`source /path_to_env/bin/activate`
+where path_to_env is the full path from your home directory to the environment folder then add /bin/activate
 
 You can install a package with:
 `pip install <package name>`. 

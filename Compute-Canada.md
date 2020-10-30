@@ -25,11 +25,27 @@ If you need a software that is not available as module, you have multiple option
 3. Contact the technical support to add your module.
 
 ### Python
-If you are using python, you can install packages in virtual environments with pip. Compute Canada recommend to avoid Anaconda because package install with it are not optimized for the specific CPU architecture. Instead, you should use virtualenv and pip.
+If you are using python, you can install packages in virtual environments with pip. **Compute Canada recommend to avoid Anaconda because package install with it are not optimized for the specific CPU architecture**. Instead, you should use virtualenv and pip.
 
-Use `virtualenv --no-download /path/to/env` to create a virtual environment, `source /path/to/env` to activate the environment and `pip install <package name>` to install a package. If you want to use PyTorch, run `pip install torch torchvision` once your virtual environment is activated.
+First, to create a virtual environment with a specific python version, ensure you have selected a Python version with module load python.
 
-There is exhaustive information about environment creation and python version installation if you follow this link: [Compute Canada Python](https://docs.computecanada.ca/wiki/Python) 
+Execute the following line in your terminal to load the version of your choice using module load. :
+
+`module load python/<version>`
+
+For example: `module load python/3.8`
+
+Then, use `virtualenv --no-download /path/to/env` to create a virtual environment
+
+You can activate the environment using:
+`source /path/to/env`
+
+You can install a package with:
+`pip install <package name>`. 
+
+If you want to use PyTorch for example, run `pip install torch torchvision` once your virtual environment is activated.
+
+If you want to know more about python on Compute Canada there is exhaustive informations about environment creation and python version installation if you follow this link: [Compute Canada Python](https://docs.computecanada.ca/wiki/Python) 
 
 ## Job Submission
 Task are run with a scheduler so you need to ask for your resources and wait for them to be available. In practice this mean that you run a bash script with [Slurm](https://en.wikipedia.org/wiki/Slurm_Workload_Manager). In this script, you specify the **resources needed**, the expected **running time** and the **command** to run your task. If your time is exceeded, your job will be killed. Once your script is executed, it will be added to a waiting list and only when the resources are available your job will start.

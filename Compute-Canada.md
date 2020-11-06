@@ -132,6 +132,33 @@ python train.py --output $SCRATCH/output --dataset $DATASET
 
 Training output will be in `scratch/output` and slurm will create a log in your home folder.
 
+### Job Arrays 
+If you want to execute the same task with some different parameters(parameter exploration), job arrays is a simple and effective way to submit multiple jobs at once with varying parameters.
+
+The following example show a simple parameter exploration with an array of 3 tasks.
+```
+#!/bin/bash
+#SBATCH --nodes=1
+#SBATCH --account=def-someuser # Sponsor account
+#SBATCH --gres=gpu:1           # Number of GPU(s) per node
+#SBATCH --cpus-per-task=8      # CPU cores/threads
+#SBATCH --mem=16000M           # memory per node
+#SBATCH --time=0-19:00         # time (DD-HH:MM)
+#SBATCH --array=0-11           # $SLURM_ARRAY_TASK_ID takes values from 0 to 2 (inclusive)
+
+module load python/3.8.2
+source $HOME/dev_3.8.2/bin/activate
+
+GROUP_SIZE=(64 32 16)
+N_UP=(1 1 2)
+N_WCSI=(0 1 1)
+
+python train.py --group_size ${GROUP_SIZE[$SLURM_ARRAY_TASK_ID]} --n_upsample_wcsi_blocks ${N_UP[$SLURM_ARRAY_TASK_ID]} --n_wcsi_blocks ${N_WCSI[$SLURM_ARRAY_TASK_ID]}
+```
+The individual tasks in the array of jobs are distinguished by an environment variable called: $SLURM_ARRAY_TASK_ID
+Slurm will set this environment variable($SLURM_ARRAY_TASK_ID) to a different value for each individual task.
+
+
 ### Parameter optimization on a whole node
 This example find the best learning rate for the previous example. It use a whole node and run the training on 8 different process at the time. Each process has his own GPU.
 To execute it, follow the step from the **Simple training** example and run this script with `sbatch` :

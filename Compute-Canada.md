@@ -85,6 +85,13 @@ Their quota is different on each cluster. For more specific information, visit t
 
 Also, every node has is own local storage which is more suitable for dataset with a lot a small file. In most case, it is recommended to keep your dataset in `tar` or `zip` archive and uncompressed it on the local storage before stating your training.
 
+### Filesystem space per user
+| Disk | Capacity |
+| ---- |:--------:|
+| `/home (username)` | 50G |
+| `/scratch (username)` | 20T |
+| `/project (group username)` | 1000G |
+
 ## Useful Command
 - `diskusage_report` : show available space and number of files
 - `module load` or `ml load`: load a module

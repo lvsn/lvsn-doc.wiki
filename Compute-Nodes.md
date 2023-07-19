@@ -12,8 +12,8 @@ Currently, synchronising the processes between the students is simply done by co
 | rachmaninoff  | 12            | 64G   | Tesla K40c : 12 G <br> Tesla K40c : 12 G | 7.5 |
 | mendelssohn   | 20            | 126G   | GeForce GTX TITAN X : 12 G <br> Titan X (Pascal) : 12G | 10.0 |
 | schubert      | 12            | 126G   | Titan X (Pascal) : 12 G <br> Titan X (Pascal) : 12 G <br> Titan Xp : 12 Gb | 10.0 | 
-| tchaikovsky   | 24            | 126G   | Titan V : 12G <br> Titan RTX : 24G | 10.1 |
-| liszt   | 24            | 126G   | Titan V : 12G <br> Titan RTX : 24G | 10.1 |
+| tchaikovsky   | 24            | 126G   | Titan V : 12G <br> Titan RTX : 24G | 11.2 |
+| liszt   | 24            | 126G   | Titan V : 12G <br> Titan RTX : 24G | 11.2 |
 
 ### Data
 Also there is no way to manage memory usage on the remote machines, so please be considerate of the space you are using as other might need the space for their experimentations. We recommend to use SSD memory only on a short period of time to accelerate your experiments, do not keep data in there, the *data paths* are there for this reason. Note that if space is needed, ask on Slack (e.g. #jfgroup).
